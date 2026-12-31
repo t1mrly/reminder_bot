@@ -1,0 +1,41 @@
+# Байт-код и кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Виртуальные окружения и переменные среды
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+.env.*
+!.env.example
+
+# Сборка и упаковка
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Тесты и покрытие
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Логи и БД
+*.log
+*.sqlite3
+*.db
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+
